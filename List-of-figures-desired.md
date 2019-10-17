@@ -4,4 +4,5 @@ Please populate list of desired figures here:
 * Carbon fluxes?
 * In-situ phenology?
 * Location map of sites
+* lag correlation plot?
 * More?
