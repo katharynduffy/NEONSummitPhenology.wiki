@@ -3,4 +3,5 @@ Please populate list of desired figures here:
 * PhenoCam Images by site
 * Carbon fluxes?
 * In-situ phenology?
+* Location map of sites
 * More?
