@@ -1,0 +1,13 @@
+Please list any references you think may be relevant/useful:
+
+Richardson, Andrew D., Koen Hufkens, Tom Milliman, and Steve Frolking. “Intercomparison of Phenological Transition Dates Derived from the PhenoCam Dataset V1.0 and MODIS Satellite Remote Sensing.” Scientific Reports 8, no. 1 (April 9, 2018): 5679. https://doi.org/10.1038/s41598-018-23804-6.
+
+Kosmala, Margaret, Alycia Crall, Rebecca Cheng, Koen Hufkens, Sandra Henderson, and Andrew Richardson. “Season Spotter: Using Citizen Science to Validate and Scale Plant Phenology from near-Surface Remote Sensing.” Remote Sensing 8, no. 9 (September 1, 2016): 726. https://doi.org/10.3390/rs8090726.
+
+Melaas, Eli K., Mark A. Friedl, and Andrew D. Richardson. “Multiscale Modeling of Spring Phenology across Deciduous Forests in the Eastern United States.” Global Change Biology 22, no. 2 (2016): 792–805. https://doi.org/10.1111/gcb.13122.
+
+Keenan, T. F., B. Darby, E. Felts, O. Sonnentag, M. A. Friedl, K. Hufkens, J. O’Keefe, et al. “Tracking Forest Phenology and Seasonal Physiology Using Digital Repeat Photography: A Critical Assessment.” Ecological Applications 24, no. 6 (2014): 1478–89. https://doi.org/10.1890/13-0652.1.
+
+Evaluation of land surface phenology from VIIRS data using time series of PhenoCam imagery 
+
+NDVI derived from near-infrared-enabled digital cameras: Applicability across different plant functional types
