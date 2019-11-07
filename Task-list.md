@@ -1,11 +1,11 @@
-Please add a task and anyone can volunteer to work on one or all(!) tasks:
+Please add a task and anyone can volunteer to work on one or all(!) tasks. Add a brief description of the data required.
 
 * Draft paper outline - Alison
 * Find useful references - Kathleen
 * Introduction
 * * Objectives - Alison
 * Materials and methods
-* * Site description - Alison
+* * Site description - Alison (summary table including climate)
 * * In situ pheno
 * * Satellite data
 * * Flux tower data
