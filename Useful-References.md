@@ -13,3 +13,5 @@ Evaluation of land surface phenology from VIIRS data using time series of PhenoC
 NDVI derived from near-infrared-enabled digital cameras: Applicability across different plant functional types
 
 Donnelly, A., Liu, L., Zhang, X. and Wingler, A. (2018) Autumn leaf phenology: discrepancies between in situ observations and satellite data at urban and rural sites. International Journal of Remote Sensing 1-22. https://www.tandfonline.com/doi/abs/10.1080/01431161.2018.1482021
+
+Seyednasrollah, B., Young, A.M., Hufkens, K., Milliman, T., Friedl, M.A., Frolking, A. and Richardson, A.D. 2019. Tracking vegetation phenology across diverse biomes using version 2.0 of the PhenoCam dataset. Scientific Data 6:222 (2019) doi:10.1038/s41597-019-0229-9.
