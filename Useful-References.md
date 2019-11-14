@@ -1,5 +1,7 @@
 Please list any references you think may be relevant/useful:
 
+Richardson, A.D., Black, T.A., Ciais, P., Delbart, N., Friedl, M.A., Gobron, N., Hollinger, D.Y., Kutsch, W.L., Longdoz, B., Luyssaert, S., Migliavacca, M., Montagnani, L., Munger, J.W., Moors, E., Piao, S.L., Rebmann, C., Reichstein, M., Saigusa, N., Tomelleri, E., Vargas, R. and Varlagin, A. 2010. Influence of spring and autumn phenological transitions on forest ecosystem productivity. Philosophical Transactions of the Royal Society B 365(1555):3227–3246.
+
 Richardson, Andrew D., Koen Hufkens, Tom Milliman, and Steve Frolking. “Intercomparison of Phenological Transition Dates Derived from the PhenoCam Dataset V1.0 and MODIS Satellite Remote Sensing.” Scientific Reports 8, no. 1 (April 9, 2018): 5679. https://doi.org/10.1038/s41598-018-23804-6.
 
 Kosmala, Margaret, Alycia Crall, Rebecca Cheng, Koen Hufkens, Sandra Henderson, and Andrew Richardson. “Season Spotter: Using Citizen Science to Validate and Scale Plant Phenology from near-Surface Remote Sensing.” Remote Sensing 8, no. 9 (September 1, 2016): 726. https://doi.org/10.3390/rs8090726.
