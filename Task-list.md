@@ -7,8 +7,9 @@ Please add a task and anyone can volunteer to work on one or all(!) tasks. Add a
 * Materials and methods
 * * Site description - Alison (summary table including climate)
 * * In situ pheno - 5 sites - Katie and Daijiang
-* * PhenoCam - Katharyn and Bijan
-* * Satellite data - MODIS (NDVI, EVI, VD) - Kai and Libon
+* * PhenoCam, MODIS (NDVI, EVI, VD), Landsat (LC) - Katharyn and Bijan
+* * CubeSat -  Libon
+* * Airborne data AOP -  Youssef
 * * Flux tower data - Rong 
 * * Statistical analyses
 
