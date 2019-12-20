@@ -11,6 +11,7 @@ Please add a task and anyone can volunteer to work on one or all(!) tasks. Add a
 * * CubeSat -  Libon
 * * Airborne data AOP -  Youssef
 * * Flux tower data - Rong 
+* * Si-x gridded map layer - Kathy
 * * Statistical analyses
 
 
