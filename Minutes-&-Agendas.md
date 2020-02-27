@@ -6,4 +6,4 @@ Meeting minutes & agendas
 
 [Minutes 01302020](https://drive.google.com/open?id=1VMDkzBUp3SOYGIuuAVuK4jC21OVlNq_M)
 
-[Agenda 01302020](https://drive.google.com/file/d/1aAk0NqIGYbZEabR0DALlnqfiMSWomGIv/view?usp=sharing))
+[Agenda 02272020](https://drive.google.com/file/d/1PM0gnf4dIWINPfXJZleKE6T75E2upROV/view?usp=sharing)
