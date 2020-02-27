@@ -1,11 +1,16 @@
-Meeting minutes & agendas
+Meeting agendas & minutes
 
-[Minutes 121919](https://drive.google.com/file/d/1siHStgX1MhE_auZ8ZJxKZkaTSKx7_A59/view?usp=sharing)
-
-[Agenda 01302020](https://drive.google.com/file/d/1aAk0NqIGYbZEabR0DALlnqfiMSWomGIv/view?usp=sharing)
-
-[Minutes 01302020](https://drive.google.com/open?id=1VMDkzBUp3SOYGIuuAVuK4jC21OVlNq_M)
+[Minutes 02272020](https://drive.google.com/file/d/1VH870g6ty6U8jUwAK1nF017i23fDdP3G/view?usp=sharing)
 
 [Agenda 02272020](https://drive.google.com/file/d/1PM0gnf4dIWINPfXJZleKE6T75E2upROV/view?usp=sharing)
 
-[Minutes 02272020](https://drive.google.com/file/d/1VH870g6ty6U8jUwAK1nF017i23fDdP3G/view?usp=sharing)
+[Minutes 01302020](https://drive.google.com/open?id=1VMDkzBUp3SOYGIuuAVuK4jC21OVlNq_M)
+
+[Agenda 01302020](https://drive.google.com/file/d/1aAk0NqIGYbZEabR0DALlnqfiMSWomGIv/view?usp=sharing)
+
+[Minutes 121919](https://drive.google.com/file/d/1siHStgX1MhE_auZ8ZJxKZkaTSKx7_A59/view?usp=sharing)
+
+
+
+
+
