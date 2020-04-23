@@ -1,5 +1,9 @@
 Meeting agendas & minutes
 
+[Minutes 04232020](https://drive.google.com/file/d/1FDRLTnJmmkt0A5kxQdsN7wHNUhSh46k-/view?usp=sharing)
+
+[Agenda 04232020](https://drive.google.com/file/d/1CbCtYm2xxq4V1fwCDWRlwJRU8qZO1OYT/view?usp=sharing)
+
 [Minutes 03262020](https://drive.google.com/file/d/1kR1K05eD_9wjIjJzHtplMJHrRLuVUHOv/view?usp=sharing)
 
 [Agenda 03262020](https://drive.google.com/file/d/10p8GDUySc4r0RRCTWF8CbherS11eSwLi/view?usp=sharing)
